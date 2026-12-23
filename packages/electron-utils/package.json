@@ -62,7 +62,7 @@
   },
   "dependencies": {
     "@genoffice/print-layout": "*",
-    "parse5": "^8.0.1",
+    "parse5": "^8.1.1",
     "undici": "^6.29.0"
   }
 }
